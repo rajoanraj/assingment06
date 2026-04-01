@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "name": "Starter Resume Kit",
+    "description": "Basic resume builder with essential templates for beginners.",
+    "price": 0,
+    "period": "one-time",
+    "tag": "new",
+    "tagType": "new",
+    "features": [
+      "10+ templates",
+      "Basic customization",
+      "Download as PDF"
+    ],
+    "icon": "./src/assets/images/products/design-tool.png"
+  },
+  {
+    "id": 2,
+    "name": "Pro Resume Builder",
+    "description": "Advanced resume builder with ATS-friendly templates.",
+    "price": 9.99,
+    "period": "monthly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "100+ templates",
+      "ATS optimization",
+      "Export to PDF",
+      "Cover letter builder"
+    ],
+    "icon": "🚀"
+  },
+  {
+    "id": 3,
+    "name": "Career Boost Pack",
+    "description": "All-in-one career toolkit with resume, cover letter, and portfolio.",
+    "price": 19.99,
+    "period": "monthly",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": [
+      "Portfolio builder",
+      "Resume analytics",
+      "Interview tips",
+      "LinkedIn optimization"
+    ],
+    "icon": "💼"
+  },
+  {
+    "id": 4,
+    "name": "Freelancer Portfolio Pro",
+    "description": "Create stunning portfolios for freelance professionals.",
+    "price": 14.99,
+    "period": "monthly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "Custom domains",
+      "SEO optimization",
+      "Client showcase",
+      "Analytics dashboard"
+    ],
+    "icon": "🎨"
+  },
+  {
+    "id": 5,
+    "name": "Interview Prep AI",
+    "description": "AI-powered mock interviews and feedback system.",
+    "price": 12.99,
+    "period": "monthly",
+    "tag": "new",
+    "tagType": "new",
+    "features": [
+      "Mock interviews",
+      "Real-time feedback",
+      "Common Q&A library",
+      "Performance tracking"
+    ],
+    "icon": "🤖"
+  },
+  {
+    "id": 6,
+    "name": "Ultimate Career Suite",
+    "description": "Complete career development suite with all premium tools.",
+    "price": 99.99,
+    "period": "yearly",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": [
+      "All premium features",
+      "Priority support",
+      "Unlimited downloads",
+      "Advanced analytics"
+    ],
+    "icon": "🌟"
+  }
+]
